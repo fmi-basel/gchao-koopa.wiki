@@ -12,6 +12,7 @@ Where `CONFIG` is the path to the configuration file and `WORKERS` is the number
 
 Once koopa has finished running you will see a summary at the end of the standard output which will look something like this:
 
+![execution_summary](https://user-images.githubusercontent.com/45177685/194834520-7cfe842c-b8e8-4425-8909-5bb01fdf0db5.png)
 
 This will describe all tasks that had to run in order to complete the pipeline. Depending on output file presence, some will be listed as “completed” while others as “ran”. If tasks fail due to various reasons they will also be specified here. Lastly, if the progress looks “: )” the workflow completed successfully while a “: (“ will denote a failure.
 
