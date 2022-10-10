@@ -1,7 +1,7 @@
-![dependency_graph](https://user-images.githubusercontent.com/45177685/194834357-da54a844-1441-4af4-ba27-a04567dbf01a.png)
+![image](https://user-images.githubusercontent.com/45177685/194866309-963f706e-2e92-47be-9b37-ddef97890d5c.png)
 
 Legend
 * Orange boxes – (partially) GPU accelerable
-* Green boxes – input/output files
+* Wavy boxes – input/output files
 * Star (*) – multiple distinct options depending on needs
-* Border color – optional (red) or required (black)
+* Dotted lines – optional paths dependent on configuration
