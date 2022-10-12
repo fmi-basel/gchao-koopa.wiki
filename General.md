@@ -8,9 +8,9 @@ Note if you connect to tungsten locally on Mac, the path will change to `/Volume
 
 ## FMI server architecture
 While koopa could be run locally, it is highly advised to take advantage of available servers. These include:
-`xenon7.fmi.ch` – interactive server from bioinformatics
-`xenon8.fmi.ch` – interactive server from bioinformatics
-`vcl1043.fmi.ch` – slurm cluster, need to ask for access from Enrico
+* `xenon7.fmi.ch` – interactive server from bioinformatics
+* `xenon8.fmi.ch` – interactive server from bioinformatics
+* `vcl1043.fmi.ch` – slurm cluster, need to ask for access from Enrico
 
 All of these can be accessed via ssh. The slurm cluster requires jobs to be submitted and scheduled ([more info](https://slurm.schedmd.com/quickstart.html)).
 
