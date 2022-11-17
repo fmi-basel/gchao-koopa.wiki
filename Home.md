@@ -7,6 +7,8 @@ There are a few pages in this wiki describing the following things:
 * [General](https://github.com/BBQuercus/koopa/wiki/General) - detailed information on the FMI server architecture, and folder structures
 * Usage
   * [Pipeline](https://github.com/BBQuercus/koopa/wiki/Usage-Pipeline) - how to run the pipeline
-  * [Output](https://github.com/BBQuercus/koopa/wiki/Usage-Output) - what the `summary.csv` file contains and how to interpret it
+  * [Output & Analysis](https://github.com/BBQuercus/koopa/wiki/Usage-Output) - what the `summary.csv` file contains and how to interpret it
   * [Visualize](https://github.com/BBQuercus/koopa/wiki/Usage-Visualize) - how to use the napari plugin to visualize the output
   * [Models](https://github.com/BBQuercus/koopa/wiki/Usage-Models) - what models we have available and how to train new ones
+* Videos
+  * [To be added]
