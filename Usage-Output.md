@@ -25,3 +25,10 @@ area_* | Total area in px of nucleus/cytoplasm.
 eccentricity_* | Eccentricity (0 is circular) of nucleus/cytoplasm.
 num_cells | Total number of cells (since cell_id’s are only present if cells contain spots).
 nuclear | Whether the spot is located in the nucleus or not.
+
+## Analysis
+All subsequent analysis can be done in any software of choice (python, R, Knime, Matlab). Lab members can upload their analysis workflows to the `Koopa-analysis` folder in this repository in a folder with their FMI name and subsequently the project folder, e.g. `koopa-analysis/eichbast/smgcn4`. Every folder should contain the following files:
+* `koopa.cfg` – to reproduce the analysis
+* `README.md` - short readme outlining what the project was about for future reference
+* `requirements.txt` - any requirements to reproduce the analysis (e.g. package versions)
+* `analysis` - the actual analysis as notebook, workflow, script, etc.
