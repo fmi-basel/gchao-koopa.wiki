@@ -1,6 +1,12 @@
 ## Creating a configuration file
 To run koopa, a configuration file is required where all parameters are kept. The default configuration file can be downloaded [here](). Just download it using your browser's `Save As`. Descriptions as to what the parameters do are described in the file directly. Some additional information is described in the [components chapter](https://github.com/BBQuercus/koopa/wiki/Components). Once you have this configuration file you can reuse it for all subsequent analyses.
 
+### Configuration file conventions
+Koopa has a central configuration file. There are a few key conventions that must be followed in order to make koopa happy:
+* Channels are always `0-indexed` and are based on alphabetical order (ie. `w1` before `w2`).
+* Paths should always be passed in their entirety. Remember to check the root name (as described above).
+* For list parameters, integers (channel indices) can be passed directly but strings have to be set in quotes (e.g. `[0, 1]`, `[“one”, “two”]`)
+* Boolean parameters have to be written as `True` and `False` respectively.
 
 # Accessing the web interface
 Log in to the prefect web interface at [http://app.prefect.cloud/](http://app.prefect.cloud/) with the credentials provided.
