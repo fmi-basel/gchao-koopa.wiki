@@ -1,3 +1,10 @@
+## Output folder and file structure
+After running koopa, every task will have its own output directory. These are named after the task and might contain the channel index to avoid duplication. Every folder contains all task-output files for every image to be processed. In addition there are a few more “wildcard” files that will appear in the analysis directory:
+* `koopa.cfg` – The same configuration file you used to run the pipeline with some additional metadata. In case you want to rerun your analysis or check which parameters were used, this is the place to go.
+* `summary.csv` – The key output file containing everything you need for subsequent analysis. Every row corresponds to one spot and its associated values / measurements. The details of the output file are described below.
+* `alignment.npy` / `alignment_pre.tif` / `alignment_post.tif` – In case alignment was performed, the two `.tiff` files serve as a quick visual check for proper transformations. The `.npy` file is used internally and stores the affine transformation matrix.
+
+
 ## Output summary file
 The `summary.csv` file contains a bunch of columns that are described below.
 
