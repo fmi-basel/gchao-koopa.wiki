@@ -8,7 +8,7 @@ Koopa has a central configuration file. There are a few key conventions that mus
 * For list parameters, integers (channel indices) can be passed directly but strings have to be set in quotes (e.g. `[0, 1]`, `[“one”, “two”]`)
 * Boolean parameters have to be written as `True` and `False` respectively.
 
-# Accessing the web interface
+## Accessing the web interface
 Log in to the prefect web interface at [http://app.prefect.cloud/](http://app.prefect.cloud/) with the credentials provided.
 
 ## Setting up Email-notifications
