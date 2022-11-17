@@ -3,7 +3,7 @@ To run koopa, a configuration file is required where all parameters are kept. Th
 
 
 # Accessing the web interface
-Log in to the prefect web interface at [http://app.prefect.cloud/]() with the credentials provided.
+Log in to the prefect web interface at [http://app.prefect.cloud/](http://app.prefect.cloud/) with the credentials provided.
 
 ## Setting up Email-notifications
 To get notified when a workflow finishes running you can enable Email notifications in the interface:
