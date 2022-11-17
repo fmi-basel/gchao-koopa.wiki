@@ -4,7 +4,7 @@ To run koopa, a configuration file is required where all parameters are kept. Th
 ### Configuration file conventions
 Koopa has a central configuration file. There are a few key conventions that must be followed in order to make koopa happy:
 * Channels are always `0-indexed` and are based on alphabetical order (ie. `w1` before `w2`).
-* Paths should always be passed in their entirety. Remember to check the root name (as described above).
+* Paths should always be passed in their entirety. Remember to check the root name (as described in the [General chapter](https://github.com/BBQuercus/koopa/wiki/General).
 * For list parameters, integers (channel indices) can be passed directly but strings have to be set in quotes (e.g. `[0, 1]`, `[“one”, “two”]`)
 * Boolean parameters have to be written as `True` and `False` respectively.
 
