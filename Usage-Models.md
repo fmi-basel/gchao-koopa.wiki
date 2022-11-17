@@ -31,7 +31,7 @@ After training a new model, please upload it together with the corresponding dat
 
 ### Cellpose segmentation models
 * Follow the latest docs on their [website](https://cellpose.readthedocs.io/en/latest/index.html).
-* TODO add option to pass path as parameter.
+* Once trained, the model files can be passed to the `cellpose_models` argument in the configuration file.
 
 ### Other segmentation models
 * Label images using the ROI manager and freehand/polygon selection tools. Add regions using [T].
