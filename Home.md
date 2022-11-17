@@ -8,5 +8,5 @@ There are a few pages in this wiki describing the following things:
 * Usage
   * [Pipeline](https://github.com/BBQuercus/koopa/wiki/Usage-Pipeline) - how to run the pipeline
   * [Output](https://github.com/BBQuercus/koopa/wiki/Usage-Output) - what the `summary.csv` file contains and how to interpret it
-  * [Visualize](https://github.com/BBQuercus/koopa/wiki/Usage-Output) - how to use the napari plugin to visualize the output
+  * [Visualize](https://github.com/BBQuercus/koopa/wiki/Usage-Visualize) - how to use the napari plugin to visualize the output
   * [Models](https://github.com/BBQuercus/koopa/wiki/Usage-Models) - what models we have available and how to train new ones
