@@ -1,4 +1,4 @@
-There are two main parts to Koopa – the core pipeline used to actually run everything and the subsequent visualization steps.
+There are two and a half main parts to Koopa – the core package `koopa` (and the prefect-pipeline `koopa-flows` used to actually run everything) as well as the subsequent visualization steps `koopa-viz`.
 
 ## Installation of the pipeline
 For people at the institute there is no installation required. Just log into the provided cloud interface and follow the [usage chapter](https://github.com/BBQuercus/koopa/wiki/Usage-Pipeline).
