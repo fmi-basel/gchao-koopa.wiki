@@ -1,12 +1,14 @@
 ## Output folder and file structure
 After running koopa, every task will have its own output directory. These are named after the task and might contain the channel index to avoid duplication. Every folder contains all task-output files for every image to be processed. In addition there are a few more “wildcard” files that will appear in the analysis directory:
 * `koopa.cfg` – The same configuration file you used to run the pipeline with some additional metadata. In case you want to rerun your analysis or check which parameters were used, this is the place to go.
-* `summary.csv` – The key output file containing everything you need for subsequent analysis. Every row corresponds to one spot and its associated values / measurements. The details of the output file are described below.
+* `summary.csv` / `summary_cells.csv` – The key output files containing everything you need for subsequent analysis. Every row corresponds to one spot / cell respectively and its associated values and measurements. The details of the output files are described below. They can be combined to one large summary file by joining the `FileID` and `cell_id` columns.
 * `alignment.npy` / `alignment_pre.tif` / `alignment_post.tif` – In case alignment was performed, the two `.tiff` files serve as a quick visual check for proper transformations. The `.npy` file is used internally and stores the affine transformation matrix.
+* `conda-environment.yaml` - A list of all packages used for the analysis to report specific versions or for troubleshooting.
+* `system-info.json` - Basic system information for reproducibility in case of differing operating systems.
 
 
-## Output summary file
-The `summary.csv` file contains a bunch of columns that are described below.
+## Output summary files
+The `summary.csv` and `summary_cells.csv` files contain a bunch of columns that are described below.
 
 Name | Description
 -- | --
@@ -29,6 +31,6 @@ nuclear | Whether the spot is located in the nucleus or not.
 ## Analysis
 All subsequent analysis can be done in any software of choice (python, R, Knime, Matlab). Lab members can upload their analysis workflows to the `Koopa-analysis` folder in this repository in a folder with their FMI name and subsequently the project folder, e.g. `koopa-analysis/eichbast/smgcn4`. Every folder should contain the following files:
 * `koopa.cfg` – to reproduce the analysis
-* `README.md` - short readme outlining what the project was about for future reference
+* `README.md` - short readme outlining what the project was about for future reference. GitHub will display this in the folder using [Markdown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 * `requirements.txt` - any requirements to reproduce the analysis (e.g. package versions)
 * `analysis` - the actual analysis as notebook, workflow, script, etc.
