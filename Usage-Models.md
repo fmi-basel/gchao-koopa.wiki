@@ -3,9 +3,9 @@
 ### deepBlink
 Name | Data | What for?
 -- | -- | --
-model_fish |   |  
-model_ms2 |   |  
-model_suntag |   |  
+model_fish | esther_fish.npz | Primary FISH spot detection model for most use cases encountered on Johnson
+model_ms2 | esther_ms2.npz | MS2 mRNA spot detection model only detecting cytoplasmic spots
+model_suntag | esther_suntag.npz | SunTag spot detection model
 210910_141210_jess_hr38 | 20210910_tsites_hr38.npz | Not pre-trained on combination of previous labels and new hr38 -> hr38 (Flies)
 210503_103022_JM_FISH_4 | 20210503_tsites_clean.npz | Not pre-trained -> kay, best (Flies)
   |   |  
