@@ -1,3 +1,5 @@
+[Home](https://github.com/fmi-basel/gchao-koopa/wiki)
+
 1. [Installation](https://github.com/fmi-basel/gchao-koopa/wiki/Installation)
 2. [Components](https://github.com/fmi-basel/gchao-koopa/wiki/Components)
     * [Dependency Graph](https://github.com/fmi-basel/gchao-koopa/wiki/Dependency-Graph)
